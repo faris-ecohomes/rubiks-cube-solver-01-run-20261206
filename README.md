@@ -8,7 +8,7 @@ A near-optimal Rubik's Cube solver for the make.fun competition: one program ans
 
 ## How it works
 
-Kociemba-coordinate two-phase IDA* — twist/flip/slice coordinates for phase 1 with combined (twist, slice) and (flip, slice) pruning tables, corner/edge permutation coordinates for phase 2 — run under **three U/D axes**: the same solver is applied to the cube conjugated by a whole-cube rotation (so a different pair of faces plays the role of U/D), and the best of the three solutions is kept. Search is budgeted by node counts only, never the clock, so two runs write identical bytes.
+Kociemba-coordinate two-phase IDA* — twist/flip/slice coordinates for phase 1 with combined (twist, slice) and (flip, slice) pruning tables, corner/edge permutation coordinates for phase 2 — run under **three U/D axes**: the same solver is applied to the cube conjugated by a whole-cube rotation (so a different pair of faces plays the role of U/D), and the best of the three solutions is kept. Search is budgeted by node counts only, never the clock, so two runs write identical bytes and the whole set finishes well inside the 60-second wall.
 
 Practice set (kit): **697,332** vs the house baseline two-phase 1.0.0 at **585,405** — 10/10 solved, 18–20 moves each (par 14–16).
 
